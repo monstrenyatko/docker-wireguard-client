@@ -1,4 +1,4 @@
-FROM monstrenyatko/alpine:2026-12-14
+FROM monstrenyatko/alpine:2026-12-22
 
 LABEL maintainer="Oleg Kovalenko <monstrenyatko@gmail.com>"
 
